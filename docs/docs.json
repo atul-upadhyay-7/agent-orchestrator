@@ -360,5 +360,23 @@
     "codeblocks": {
       "theme": "github-dark"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/adr/:slug",
+      "destination": "/archive/adr/:slug"
+    },
+    {
+      "source": "/introduction",
+      "destination": "/"
+    },
+    {
+      "source": "/reference/cli",
+      "destination": "/cli"
+    },
+    {
+      "source": "/guides/remote-access",
+      "destination": "/configuration/remote-access"
+    }
+  ]
 }
